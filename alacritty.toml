@@ -1,8 +1,7 @@
-import = ["~/.config/alacritty/catppuccin-alacritty/catppuccin-mocha.toml"]
 
 
 [font]
-size = 13.0
+size = 12.0
 
 [font.bold]
 family = "Cascadia Code NF"
@@ -20,4 +19,16 @@ style = "Bold Italic"
 family = "Cascadia Code NF"
 style = "Light"
 
+[[keyboard.bindings]]
+key = "Insert"
+mods = "Shift"
+mode = "~Vi"
+action = "Paste"
 
+[[keyboard.bindings]]
+key = "Insert"
+mods = "Control"
+action = "Copy"
+
+[general]
+import = ["~/.config/alacritty/catppuccin-alacritty/catppuccin-mocha.toml"]
